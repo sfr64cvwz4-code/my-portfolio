@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>わたしの好きなもの</title>
+  <style>
+    :root {
+      --blue: #83c9e8;
+      --blue-dark: #4d9fc5;
+      --blue-pale: #eaf8ff;
+      --ink: #496474;
+      --white: #ffffff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--ink);
+      font-family: "Hiragino Maru Gothic ProN", "Yu Gothic", sans-serif;
+      background: linear-gradient(180deg, #eaf8ff 0%, #f8fdff 100%);
+    }
+    main {
+      width: min(760px, calc(100% - 36px));
+      margin: 0 auto;
+      padding: 76px 0 90px;
+      text-align: center;
+    }
+    .tiny {
+      color: var(--blue-dark);
+      font-size: .8rem;
+      letter-spacing: .22em;
+      font-weight: 700;
+    }
+    h1 {
+      margin: 12px 0 42px;
+      color: #579fc2;
+      font-size: clamp(2rem, 7vw, 3.1rem);
+      font-weight: 700;
+      letter-spacing: .08em;
+    }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+    .card {
+      padding: 34px 18px 30px;
+      background: var(--white);
+      border: 2px solid #d7f0fc;
+      border-radius: 28px;
+      box-shadow: 0 12px 28px rgba(96, 174, 207, .12);
+    }
+    .icon {
+      display: grid;
+      place-items: center;
+      width: 116px;
+      height: 116px;
+      margin: 0 auto 20px;
+      border-radius: 50%;
+      background: var(--blue-pale);
+      font-size: 4.1rem;
+    }
+    h2 {
+      margin: 0;
+      color: #579fc2;
+      font-size: 1.25rem;
+      font-weight: 700;
+    }
+    @media (max-width: 520px) {
+      main { padding-top: 58px; }
+      .cards { grid-template-columns: 1fr; gap: 16px; }
+      .card { padding: 25px 16px; }
+      .icon { width: 100px; height: 100px; font-size: 3.5rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tiny">MY FAVORITES</div>
+    <h1>わたしの好きなもの</h1>
+    <div class="cards">
+      <section class="card">
+        <div class="icon" aria-hidden="true">🍓</div>
+        <h2>好きな食べ物：いちご</h2>
+      </section>
+      <section class="card">
+        <div class="icon" aria-hidden="true">🐈</div>
+        <h2>好きな動物：猫</h2>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
